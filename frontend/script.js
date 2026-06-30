@@ -1,4 +1,4 @@
-const API_BASE_URL = "http://localhost:5000/api";
+const API_BASE_URL = "https://campus-marketplace-production-cfea.up.railway.app/api";
 const API_BASE = API_BASE_URL;
 
 const PUBLIC_PAGES = ["index.html", "login.html", "register.html"];
