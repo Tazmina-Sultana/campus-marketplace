@@ -95,14 +95,7 @@ This version adds several free-resource improvements for semester submission:
 - Duplicate review prevention added for completed orders/bookings.
 - Product automatically becomes `sold` after buyer confirms receiving the order.
 
-## Important for Existing Database
-If you already imported the old database and want to keep data, run this file once in phpMyAdmin:
-
-```sql
-database/upgrade_existing_database.sql
-```
-
-For a fresh demo database, import:
+## Database
 
 ```sql
 database/campus_marketplace.sql
